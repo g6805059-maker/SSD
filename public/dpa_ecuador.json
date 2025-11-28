@@ -1,0 +1,1006 @@
+[
+  {
+    "provincia": "Azuay",
+    "cantones": [
+      {
+        "canton": "Cuenca",
+        "parroquias": ["Bellavista", "Cañaribamba", "El Batán", "El Sagrario", "El Vecino", "Gil Ramírez Dávalos", "Hermano Miguel", "Huayna Cápac", "Machángara", "Monay", "San Blas", "San Sebastián", "Sucre", "Totoracocha", "Yanuncay", "Baños", "Chaucha", "Checa", "Chiquintad", "Cumbe", "Llacao", "Molleturo", "Nulti", "Octavio Cordero Palacios", "Paccha", "Quingeo", "Ricaurte", "San Joaquín", "Santa Ana", "Sayausí", "Sidcay", "Sinincay", "Tarqui", "Turi", "Valle"]
+      },
+      {
+        "canton": "Camilo Ponce Enríquez",
+        "parroquias": ["Camilo Ponce Enríquez", "El Carmen de Pijilí"]
+      },
+      {
+        "canton": "Chordeleg",
+        "parroquias": ["Chordeleg", "La Unión", "Luis Galarza Orellana (Delegsol)", "Principal", "San Martín de Puzhío"]
+      },
+      {
+        "canton": "El Pan",
+        "parroquias": ["El Pan", "San Vicente"]
+      },
+      {
+        "canton": "Girón",
+        "parroquias": ["Girón", "Asunción", "San Gerardo"]
+      },
+      {
+        "canton": "Guachapala",
+        "parroquias": ["Guachapala"]
+      },
+      {
+        "canton": "Gualaceo",
+        "parroquias": ["Gualaceo", "Daniel Córdova Toral (El Oriente)", "Jadán", "Luis Cordero Vega", "Mariano Moreno", "Remigio Crespo Toral (Gúlag)", "San Juan", "Zhidmad"]
+      },
+      {
+        "canton": "Nabón",
+        "parroquias": ["Nabón", "Cochapata", "El Progreso", "Las Nieves (Chaya)"]
+      },
+      {
+        "canton": "Oña",
+        "parroquias": ["San Felipe de Oña", "Susudel"]
+      },
+      {
+        "canton": "Paute",
+        "parroquias": ["Paute", "Buluán (José Víctor Izquierdo)", "Chicán (Guillermo Ortega)", "El Cabo", "Guarainag", "San Cristóbal (Carlos Ordóñez Lazo)", "Tomebamba", "Dug-dug"]
+      },
+      {
+        "canton": "Pucará",
+        "parroquias": ["Pucará", "San Rafael de Sharug"]
+      },
+      {
+        "canton": "San Fernando",
+        "parroquias": ["San Fernando", "Chumblín"]
+      },
+      {
+        "canton": "Santa Isabel",
+        "parroquias": ["Santa Isabel (Chaguarurco)", "Abdón Calderón (La Unión)", "El Carmen de Pijilí", "Shaglli"]
+      },
+      {
+        "canton": "Sevilla de Oro",
+        "parroquias": ["Sevilla de Oro", "Amaluza", "Palmas"]
+      },
+      {
+        "canton": "Sígsig",
+        "parroquias": ["Sígsig", "Cuchil (Cutchil)", "Gima", "Guel", "Ludo", "San Bartolomé", "San José de Raranga"]
+      }
+    ]
+  },
+  {
+    "provincia": "Bolívar",
+    "cantones": [
+      {
+        "canton": "Guaranda",
+        "parroquias": ["Ángel Polibio Cháves", "Gabriel Ignacio Veintimilla", "Guanujo", "Facundo Vela", "Guanujo", "Julio E. Moreno", "Las Naves", "Salinas", "San Lorenzo", "San Simón", "Santa Fé", "Simiátug", "San Luis de Pambil"]
+      },
+      {
+        "canton": "Caluma",
+        "parroquias": ["Caluma"]
+      },
+      {
+        "canton": "Chimbo",
+        "parroquias": ["San José de Chimbo", "Asunción (Asancoto)", "Caluma", "Magdalena (Chapacoto)", "San Sebastián", "Telimbela"]
+      },
+      {
+        "canton": "Chillanes",
+        "parroquias": ["Chillanes", "San José del Tambo"]
+      },
+      {
+        "canton": "Echeandía",
+        "parroquias": ["Echeandía"]
+      },
+      {
+        "canton": "Las Naves",
+        "parroquias": ["Las Mercedes"]
+      },
+      {
+        "canton": "San Miguel",
+        "parroquias": ["San Miguel", "Balsapamba", "Bilován", "Régulo de Mora", "San Pablo", "Santiago"]
+      }
+    ]
+  },
+  {
+    "provincia": "Cañar",
+    "cantones": [
+      {
+        "canton": "Azogues",
+        "parroquias": ["Aurelio Bayas Martínez", "Azogues", "Borrero", "San Francisco", "Cojitambo", "Guapán", "Javier Loyola", "Luis Cordero", "Pindilig", "Rivera", "San Miguel", "Taday"]
+      },
+      {
+        "canton": "Biblián",
+        "parroquias": ["Biblián", "Jerusalén", "Nazón", "San Francisco de Sageo", "Turupamba"]
+      },
+      {
+        "canton": "Cañar",
+        "parroquias": ["Cañar", "Chontamarca", "Chorocopte", "Ducur", "General Morales", "Gualleturo", "Honorato Vásquez", "Ingapirca", "Juncal", "San Antonio", "Zhud"]
+      },
+      {
+        "canton": "Déleg",
+        "parroquias": ["Déleg", "Solano"]
+      },
+      {
+        "canton": "El Tambo",
+        "parroquias": ["El Tambo"]
+      },
+      {
+        "canton": "La Troncal",
+        "parroquias": ["La Troncal", "Manuel J. Calle", "Pancho Negro"]
+      },
+      {
+        "canton": "Suscal",
+        "parroquias": ["Suscal"]
+      }
+    ]
+  },
+  {
+    "provincia": "Carchi",
+    "cantones": [
+      {
+        "canton": "Tulcán",
+        "parroquias": ["González Suárez", "Tulcán", "El Carmelo (El Pun)", "Julio Andrade (Orejuela)", "Maldonado", "Pioter", "Tobar Donoso", "Tufiño", "Urbina", "El Chical", "Santa Martha de Cuba"]
+      },
+      {
+        "canton": "Bolívar",
+        "parroquias": ["Bolívar", "García Moreno", "Los Andes", "Monte Olivo", "San Vicente de Pusir", "San Rafael"]
+      },
+      {
+        "canton": "Espejo",
+        "parroquias": ["El Ángel", "27 de Septiembre", "El Goaltal", "La Libertad", "San Isidro"]
+      },
+      {
+        "canton": "Mira",
+        "parroquias": ["Mira (Cab. en San Nicolás de Mira)", "Concepción", "Jijón y Caamaño (Cab. en Río Blanco)", "Juan Montalvo (San Ignacio de Quil)"]
+      },
+      {
+        "canton": "Montúfar",
+        "parroquias": ["San Gabriel", "González Suárez", "Cristóbal Colón", "Chitán de Navarretes", "Fernández Salvador", "La Paz", "Piartal"]
+      },
+      {
+        "canton": "San Pedro de Huaca",
+        "parroquias": ["Huaca", "Mariscal Sucre"]
+      }
+    ]
+  },
+  {
+    "provincia": "Chimborazo",
+    "cantones": [
+      {
+        "canton": "Riobamba",
+        "parroquias": ["Lizarzaburu", "Maldonado", "Velasco", "Veloz", "Yaruquíes", "Cacha", "Calpi", "Cubijíes", "Flores", "Licán", "Lictos", "Pungalá", "Punín", "Químiag", "San Juan", "San Luis"]
+      },
+      {
+        "canton": "Alausi",
+        "parroquias": ["Alausí", "Achupallas", "Guasuntos", "Huigra", "Multitud", "Pistishi (Nariz del Diablo)", "Pumallacta", "Sevilla", "Sibambe", "Tixán"]
+      },
+      {
+        "canton": "Chambo",
+        "parroquias": ["Chambo"]
+      },
+      {
+        "canton": "Chunchi",
+        "parroquias": ["Chunchi", "Capzol", "Compud", "Gonzol", "Llagos"]
+      },
+      {
+        "canton": "Colta",
+        "parroquias": ["Villa la Unión (Cajabamba)", "Cañi", "Columbe", "Juan de Velasco (Pangor)", "Santiago de Quito (Cab. en Cajabamba)"]
+      },
+      {
+        "canton": "Cumandá",
+        "parroquias": ["Cumandá"]
+      },
+      {
+        "canton": "Guamote",
+        "parroquias": ["Guamote", "Cebadas", "Palmira"]
+      },
+      {
+        "canton": "Guano",
+        "parroquias": ["La Matriz", "El Rosario", "Guanando", "Ilapo", "La Providencia", "San Andrés", "San Gerardo de Pacaicaguan", "San Isidro de Patulú", "San José del Chazo", "Santa Teresita", "Valparaíso"]
+      },
+      {
+        "canton": "Pallatanga",
+        "parroquias": ["Pallatanga"]
+      },
+      {
+        "canton": "Penipe",
+        "parroquias": ["Penipe", "El Altar", "Matus", "Puela", "San Antonio de Bayushig", "La Candelaria"]
+      }
+    ]
+  },
+  {
+    "provincia": "Cotopaxi",
+    "cantones": [
+      {
+        "canton": "Latacunga",
+        "parroquias": ["La Matriz", "Eloy Alfaro", "Ignacio Flores", "Juan Montalvo", "San Buenaventura", "Alaques", "Belisario Quevedo", "Guaitacama", "Joseguango Bajo", "Mulaló", "Once de Noviembre", "Poaló", "San Juan de Pastocalle", "Tanicuchí", "Toacaso"]
+      },
+      {
+        "canton": "La Maná",
+        "parroquias": ["El Carmen", "La Maná", "El Triunfo", "Guasaganda", "Pucayacu"]
+      },
+      {
+        "canton": "Pangua",
+        "parroquias": ["El Corazón", "Moraspungo", "Pinllopata", "Ramón Campaña"]
+      },
+      {
+        "canton": "Pujilí",
+        "parroquias": ["Pujilí", "Angamarca", "Guangaje", "La Victoria", "Pilaló", "Tingo", "Zumbahua"]
+      },
+      {
+        "canton": "Salcedo",
+        "parroquias": ["San Miguel", "Antonio José Holguín", "Cusubamba", "Mulalillo", "Mulliquindil", "Pansaleo"]
+      },
+      {
+        "canton": "Saquisilí",
+        "parroquias": ["Saquisilí", "Canchagua", "Chantilín", "Cochapamba"]
+      },
+      {
+        "canton": "Sigchos",
+        "parroquias": ["Sigchos", "Chugchilán", "Isinliví", "Las Pampas", "Palo Quemado"]
+      }
+    ]
+  },
+  {
+    "provincia": "El Oro",
+    "cantones": [
+      {
+        "canton": "Machala",
+        "parroquias": ["Machala", "Puerto Bolívar", "La Providencia", "El Cambio"]
+      },
+      {
+        "canton": "Arenillas",
+        "parroquias": ["Arenillas", "Chacras", "La Cuca", "Palmales"]
+      },
+      {
+        "canton": "Atahualpa",
+        "parroquias": ["Paccha", "Ayapamba", "Milagro", "San José", "San Juan de Cerro Azul", "Cordoncillo"]
+      },
+      {
+        "canton": "Balsas",
+        "parroquias": ["Balsas", "Bellamaría"]
+      },
+      {
+        "canton": "Chilla",
+        "parroquias": ["Chilla"]
+      },
+      {
+        "canton": "El Guabo",
+        "parroquias": ["El Guabo", "Barbones", "La Iberia", "Río Bonito", "Tendales"]
+      },
+      {
+        "canton": "Huaquillas",
+        "parroquias": ["Huaquillas", "Ecuador", "El Paraíso", "Hualtaco", "Milton Reyes", "Unión Lojana"]
+      },
+      {
+        "canton": "Las Lajas",
+        "parroquias": ["La Victoria", "El Paraíso", "La Libertad", "San Isidro"]
+      },
+      {
+        "canton": "Marcabelí",
+        "parroquias": ["Marcabelí", "El Ingenio"]
+      },
+      {
+        "canton": "Pasaje",
+        "parroquias": ["Bolívar", "Loma de Franco", "Ochoa León", "Tres Cerritos", "Buenavista", "Cañaquemada", "Casacay", "La Peaña", "Progreso", "Uzhcurrumi"]
+      },
+      {
+        "canton": "Piñas",
+        "parroquias": ["La Matriz", "La Susaya", "Piñas Grande", "Capiro", "La Bocana", "Moromoro", "Piedras", "San Roque", "Saracay"]
+      },
+      {
+        "canton": "Portovelo",
+        "parroquias": ["Portovelo", "Curtincapac", "Morales", "Salatí"]
+      },
+      {
+        "canton": "Santa Rosa",
+        "parroquias": ["Santa Rosa", "Puerto Jelí", "Jambelí", "Bellavista", "La Avanzada", "San Antonio", "Torata", "Victoria"]
+      },
+      {
+        "canton": "Zaruma",
+        "parroquias": ["Zaruma", "Abañín", "Arcapamba", "Guanazán", "Guizhaguiña", "Huertas", "Malvas", "Muluncay", "Salatí", "Sinsao"]
+      }
+    ]
+  },
+  {
+    "provincia": "Esmeraldas",
+    "cantones": [
+      {
+        "canton": "Esmeraldas",
+        "parroquias": ["Bartolomé Ruíz", "5 de Agosto", "Esmeraldas", "Luis Tello", "Simón Plata Torres", "Atacames", "Camarones", "Coronel Carlos Concha Torres", "Chinca", "Majua", "San Mateo", "Súa", "Tabiazo", "Tonsupa", "Vuelta Larga"]
+      },
+      {
+        "canton": "Atacames",
+        "parroquias": ["Atacames", "La Unión", "Súa", "Tonchigüe", "Tonsupa"]
+      },
+      {
+        "canton": "Eloy Alfaro",
+        "parroquias": ["Valdez (Limones)", "Anchayacu", "Atahualpa", "Borbón", "Colón Eloy del María", "La Tola", "Luis Vargas Torres", "Maldonado", "Pampanal de Bolívar", "San Francisco de Onzole", "Santo Domingo de Onzole", "Selva Alegre", "Telembí", "Timbiré"]
+      },
+      {
+        "canton": "Muisne",
+        "parroquias": ["Muisne", "Bolívar", "Daule", "Galera", "Quingue", "Salima", "San Francisco", "San Gregorio", "San José de Chamanga"]
+      },
+      {
+        "canton": "Quinindé",
+        "parroquias": ["Rosa Zárate", "Cube", "Chura", "Malimpia", "Viche", "La Unión"]
+      },
+      {
+        "canton": "Rioverde",
+        "parroquias": ["Rioverde", "Chontaduro", "Chumundé", "Lagarto", "Montalvo", "Rocafuerte"]
+      },
+      {
+        "canton": "San Lorenzo",
+        "parroquias": ["San Lorenzo", "Alto Tambo", "Ancón", "Calderón", "Carcabí", "Concepción", "Mataje", "San Javier de Cachaví", "Santa Rita", "Tambillo", "Tululbí", "5 de Junio"]
+      }
+    ]
+  },
+  {
+    "provincia": "Galápagos",
+    "cantones": [
+      {
+        "canton": "San Cristóbal",
+        "parroquias": ["Puerto Baquerizo Moreno", "El Progreso", "Isla Santa María"]
+      },
+      {
+        "canton": "Isabela",
+        "parroquias": ["Puerto Villamil", "Tomás de Berlanga"]
+      },
+      {
+        "canton": "Santa Cruz",
+        "parroquias": ["Puerto Ayora", "Bellavista", "Santa Rosa"]
+      }
+    ]
+  },
+  {
+    "provincia": "Guayas",
+    "cantones": [
+      {
+        "canton": "Guayaquil",
+        "parroquias": ["Ayacucho", "Bolívar", "Carbo", "Chongón", "Febres Cordero", "García Moreno", "Letamendi", "Nueve de Octubre", "Olmedo", "Pascuales", "Roca", "Rocafuerte", "Sucre", "Tarqui", "Urdaneta", "Ximena", "Juan Gómez Rendón (Progreso)", "Morro", "Posorja", "Puna", "Tenguel"]
+      },
+      {
+        "canton": "Alfredo Baquerizo Moreno (Juján)",
+        "parroquias": ["Alfredo Baquerizo Moreno"]
+      },
+      {
+        "canton": "Balao",
+        "parroquias": ["Balao"]
+      },
+      {
+        "canton": "Balzar",
+        "parroquias": ["Balzar"]
+      },
+      {
+        "canton": "Colimes",
+        "parroquias": ["Colimes"]
+      },
+      {
+        "canton": "Daule",
+        "parroquias": ["Daule", "La Aurora", "Banife", "Emiliano Caicedo Marcos", "Magro", "Padre Juan Bautista Aguirre", "Santa Clara"]
+      },
+      {
+        "canton": "Durán",
+        "parroquias": ["Eloy Alfaro (Durán)", "El Recreo", "Divino Niño"]
+      },
+      {
+        "canton": "El Empalme",
+        "parroquias": ["Velasco Ibarra", "Guayas", "El Rosario"]
+      },
+      {
+        "canton": "El Triunfo",
+        "parroquias": ["El Triunfo"]
+      },
+      {
+        "canton": "General Antonio Elizalde (Bucay)",
+        "parroquias": ["General Antonio Elizalde"]
+      },
+      {
+        "canton": "Isidro Ayora",
+        "parroquias": ["Isidro Ayora"]
+      },
+      {
+        "canton": "Lomas de Sargentillo",
+        "parroquias": ["Lomas de Sargentillo"]
+      },
+      {
+        "canton": "Marcelino Maridueña",
+        "parroquias": ["Marcelino Maridueña"]
+      },
+      {
+        "canton": "Milagro",
+        "parroquias": ["Milagro", "Chope", "Mariscal Sucre", "Roberto Astudillo"]
+      },
+      {
+        "canton": "Naranjal",
+        "parroquias": ["Naranjal", "Jesús María", "San Carlos", "Santa Rosa de Flandes", "Taura"]
+      },
+      {
+        "canton": "Naranjito",
+        "parroquias": ["Naranjito"]
+      },
+      {
+        "canton": "Nobol",
+        "parroquias": ["Narcisa de Jesús"]
+      },
+      {
+        "canton": "Palestina",
+        "parroquias": ["Palestina"]
+      },
+      {
+        "canton": "Pedro Carbo",
+        "parroquias": ["Pedro Carbo", "Valle de la Virgen", "Sabanilla"]
+      },
+      {
+        "canton": "Playas",
+        "parroquias": ["General Villamil"]
+      },
+      {
+        "canton": "Salitre",
+        "parroquias": ["Salitre", "General Vernaza", "La Victoria", "Junquillal"]
+      },
+      {
+        "canton": "Samborondón",
+        "parroquias": ["Samborondón", "La Puntilla", "Tarifa"]
+      },
+      {
+        "canton": "Santa Lucía",
+        "parroquias": ["Santa Lucía"]
+      },
+      {
+        "canton": "Simón Bolívar",
+        "parroquias": ["Simón Bolívar", "Crnel. Lorenzo de Garaicoa"]
+      },
+      {
+        "canton": "Yaguachi",
+        "parroquias": ["San Jacinto de Yaguachi", "Crnel. Lorenzo de Garaicoa", "Gral. Pedro J. Montero", "Virgen de Fátima", "Yaguachi Viejo"]
+      }
+    ]
+  },
+  {
+    "provincia": "Imbabura",
+    "cantones": [
+      {
+        "canton": "Ibarra",
+        "parroquias": ["Caranqui", "Guayaquil de Alpachaca", "La Dolorosa del Priorato", "San Francisco", "Sagrado Corazón de Jesús", "Ambuquí", "Angochahua", "Carolina", "La Esperanza", "Lita", "Salinas", "San Antonio"]
+      },
+      {
+        "canton": "Antonio Ante",
+        "parroquias": ["Atuntaqui", "Andrade Marín", "Imbaya", "Natabuela", "San Francisco de Natabuela", "San José de Chaltura", "San Roque"]
+      },
+      {
+        "canton": "Cotacachi",
+        "parroquias": ["El Sagrario", "San Francisco", "Apuela", "García Moreno", "Imantag", "Peñaherrera", "Plaza Gutiérrez", "Quiroga", "6 de Julio de Cuellaje", "Vacas Galindo"]
+      },
+      {
+        "canton": "Otavalo",
+        "parroquias": ["Jordán", "El Sagrario", "Eugenio Espejo", "González Suárez", "Ilumán", "Pataquí", "San José de Quichinche", "San Juan de Ilumán", "San Luis", "San Pablo", "San Rafael", "Selva Alegre"]
+      },
+      {
+        "canton": "Pimampiro",
+        "parroquias": ["Pimampiro", "Chugá", "Mariano Acosta", "San Francisco de Sigsipamba"]
+      },
+      {
+        "canton": "San Miguel de Urcuquí",
+        "parroquias": ["Urcuquí", "Cahuasquí", "La Merced de Buenos Aires", "Pablo Arenas", "San Blas", "Tumbabiro"]
+      }
+    ]
+  },
+  {
+    "provincia": "Loja",
+    "cantones": [
+      {
+        "canton": "Loja",
+        "parroquias": ["El Sagrario", "San Sebastián", "Sucre", "Valle", "Carigan", "Chantaco", "Chuquiribamba", "El Cisne", "Gualel", "Jimbilla", "Malacatos", "Quinara", "San Lucas", "San Pedro de Vilcabamba", "Santiago", "Taquil", "Vilcabamba", "Yangana"]
+      },
+      {
+        "canton": "Calvas",
+        "parroquias": ["Cariamanga", "Chile", "San Vicente", "Colaisaca", "El Lucero", "Utuana"]
+      },
+      {
+        "canton": "Catamayo",
+        "parroquias": ["Catamayo", "San José", "El Tambo", "Guayquichuma", "La Tingue", "San Pedro de la Bendita", "Zambi"]
+      },
+      {
+        "canton": "Celica",
+        "parroquias": ["Celica", "Cruzpamba", "Pindal", "Pozul", "Sabanilla", "Teniente Maximiliano Rodríguez"]
+      },
+      {
+        "canton": "Chaguarpamba",
+        "parroquias": ["Chaguarpamba", "Buenavista", "El Rosario", "Santa Rufina"]
+      },
+      {
+        "canton": "Espíndola",
+        "parroquias": ["Amaluza", "Bellavista", "Jimbura", "Santa Teresita", "27 de Abril"]
+      },
+      {
+        "canton": "Gonzanamá",
+        "parroquias": ["Gonzanamá", "Changaimina", "Nambacola", "Purunuma", "Sacapalca"]
+      },
+      {
+        "canton": "Macará",
+        "parroquias": ["General Eloy Alfaro", "Macará", "Larama", "La Victoria", "Sabiango"]
+      },
+      {
+        "canton": "Olmedo",
+        "parroquias": ["Olmedo", "La Tingue"]
+      },
+      {
+        "canton": "Paltas",
+        "parroquias": ["Catacocha", "Lourdes", "Cangonamá", "Casanga", "Guachanamá", "Lauro Guerrero", "Orianga", "San Antonio", "Yamana"]
+      },
+      {
+        "canton": "Pindal",
+        "parroquias": ["Pindal", "Milagros", "12 de Diciembre"]
+      },
+      {
+        "canton": "Puyango",
+        "parroquias": ["Alamor", "Ciano", "El Arenal", "El Limo", "Mercadillo", "Vicentino"]
+      },
+      {
+        "canton": "Quilanga",
+        "parroquias": ["Quilanga", "Fundochamba", "San Antonio de las Aradas"]
+      },
+      {
+        "canton": "Saraguro",
+        "parroquias": ["Saraguro", "El Paraíso de Celén", "El Tablón", "Lluzhapa", "Manú", "San Antonio de Cumbe", "San Pablo de Tenta", "San Sebastián de Yúluc", "Selva Alegre", "Urdaneta"]
+      },
+      {
+        "canton": "Sozoranga",
+        "parroquias": ["Sozoranga", "Nueva Fátima", "Tacamoros"]
+      },
+      {
+        "canton": "Zapotillo",
+        "parroquias": ["Zapotillo", "Bolaspamba", "Cazaderos", "Garzareal", "Limones", "Paletillas"]
+      }
+    ]
+  },
+  {
+    "provincia": "Los Ríos",
+    "cantones": [
+      {
+        "canton": "Babahoyo",
+        "parroquias": ["Clemente Baquerizo", "Dr. Camilo Ponce", "Barreiro", "El Salto", "Caracol", "Febres Cordero", "La Unión", "Pimocha"]
+      },
+      {
+        "canton": "Baba",
+        "parroquias": ["Baba", "Guare", "Isla de Bejucal"]
+      },
+      {
+        "canton": "Buena Fé",
+        "parroquias": ["San Jacinto de Buena Fé", "Patricia Pilar"]
+      },
+      {
+        "canton": "Mocache",
+        "parroquias": ["Mocache"]
+      },
+      {
+        "canton": "Montalvo",
+        "parroquias": ["Montalvo", "La Esmeralda"]
+      },
+      {
+        "canton": "Palenque",
+        "parroquias": ["Palenque"]
+      },
+      {
+        "canton": "Puebloviejo",
+        "parroquias": ["Puebloviejo", "Puerto Pechiche", "San Juan"]
+      },
+      {
+        "canton": "Quevedo",
+        "parroquias": ["24 de Mayo", "Guayacán", "Nicolás Infante Díaz", "San Camilo", "San Cristóbal", "Siete de Octubre", "Venus del Río Quevedo", "Viva Alfaro", "La Esperanza", "San Carlos"]
+      },
+      {
+        "canton": "Quinsaloma",
+        "parroquias": ["Quinsaloma"]
+      },
+      {
+        "canton": "Urdaneta",
+        "parroquias": ["Catarama", "Ricaurte"]
+      },
+      {
+        "canton": "Valencia",
+        "parroquias": ["Valencia", "La Unión"]
+      },
+      {
+        "canton": "Ventanas",
+        "parroquias": ["Ventanas", "10 de Noviembre", "Zapotal", "Chacarita", "Los Ángeles"]
+      },
+      {
+        "canton": "Vinces",
+        "parroquias": ["Vinces", "Antonio Sotomayor", "Balzar de Vinces"]
+      }
+    ]
+  },
+  {
+    "provincia": "Manabí",
+    "cantones": [
+      {
+        "canton": "Portoviejo",
+        "parroquias": ["12 de Marzo", "Colón", "Picoazá", "Portoviejo", "San Pablo", "Andrés de Vera", "Francisco Pacheco", "18 de Octubre", "Abdón Calderón", "Alhajuela", "Chirijos", "Crucita", "Pueblo Nuevo", "Riochico", "San Plácido"]
+      },
+      {
+        "canton": "24 de Mayo",
+        "parroquias": ["Sucre", "Bellavista", "Noboa", "Arquitecto Sixto Durán Ballén"]
+      },
+      {
+        "canton": "Bolívar",
+        "parroquias": ["Calceta", "Membrillo", "Quiroga"]
+      },
+      {
+        "canton": "Chone",
+        "parroquias": ["Chone", "Santa Rita", "Boyacá", "Canuto", "Convento", "Chibunga", "Eloy Alfaro", "Ricaurte", "San Antonio"]
+      },
+      {
+        "canton": "El Carmen",
+        "parroquias": ["El Carmen", "4 de Diciembre", "Wilfrido Loor Moreira", "San Pedro de Suma"]
+      },
+      {
+        "canton": "Flavio Alfaro",
+        "parroquias": ["Flavio Alfaro", "Zapallo"]
+      },
+      {
+        "canton": "Jama",
+        "parroquias": ["Jama"]
+      },
+      {
+        "canton": "Jaramijó",
+        "parroquias": ["Jaramijó"]
+      },
+      {
+        "canton": "Jipijapa",
+        "parroquias": ["Dr. Miguel Morán Lucio", "Manuel Inocencio Parrales y Guale", "San Lorenzo de Jipijapa", "América", "El Anegado", "Julcuy", "La Unión", "Machalilla", "Membrillal", "Pedro Pablo Gómez", "Puerto Cayo"]
+      },
+      {
+        "canton": "Junín",
+        "parroquias": ["Junín"]
+      },
+      {
+        "canton": "Manta",
+        "parroquias": ["Manta", "Eloy Alfaro", "Los Esteros", "San Mateo", "Tarqui", "San Lorenzo", "Santa Marianita"]
+      },
+      {
+        "canton": "Montecristi",
+        "parroquias": ["Aníbal San Andrés", "Colorado", "General Eloy Alfaro", "Leonidas Proaño", "Montecristi", "La Pila"]
+      },
+      {
+        "canton": "Olmedo",
+        "parroquias": ["Olmedo"]
+      },
+      {
+        "canton": "Paján",
+        "parroquias": ["Paján", "Campozano", "Cascol", "Guale", "Lascano"]
+      },
+      {
+        "canton": "Pedernales",
+        "parroquias": ["Pedernales", "Cojimíes", "10 de Agosto", "Atahualpa"]
+      },
+      {
+        "canton": "Pichincha",
+        "parroquias": ["Pichincha", "Barraganete", "San Sebastián"]
+      },
+      {
+        "canton": "Puerto López",
+        "parroquias": ["Puerto López", "Machalilla", "Salango"]
+      },
+      {
+        "canton": "Rocafuerte",
+        "parroquias": ["Rocafuerte"]
+      },
+      {
+        "canton": "San Vicente",
+        "parroquias": ["San Vicente", "Canoa"]
+      },
+      {
+        "canton": "Santa Ana",
+        "parroquias": ["Santa Ana", "Lodana", "Ayacucho", "Honorato Vásquez", "La Unión", "San Pablo"]
+      },
+      {
+        "canton": "Sucre",
+        "parroquias": ["Bahía de Caráquez", "Leonidas Plaza Gutiérrez", "Charapotó", "San Isidro"]
+      },
+      {
+        "canton": "Tosagua",
+        "parroquias": ["Tosagua", "Bachillero", "Ángel Pedro Giler"]
+      }
+    ]
+  },
+  {
+    "provincia": "Morona Santiago",
+    "cantones": [
+      {
+        "canton": "Morona",
+        "parroquias": ["Macas", "Alshi", "General Proaño", "San Isidro", "Sevilla Don Bosco", "Sinaí", "Cuchaentza", "Riobamba", "San José de Morona"]
+      },
+      {
+        "canton": "Gualaquiza",
+        "parroquias": ["Gualaquiza", "Mercedes Molina", "Amazonas", "Bermejos", "Bomboiza", "El Ideal", "El Rosario", "Nueva Tarqui", "San Miguel de Cuyes", "Tucumbatza"]
+      },
+      {
+        "canton": "Huamboya",
+        "parroquias": ["Huamboya", "Chiguaza"]
+      },
+      {
+        "canton": "Limón Indanza",
+        "parroquias": ["General Leonidas Plaza Gutiérrez", "Indanza", "San Antonio", "San Carlos de Limón", "San Juan Bosco", "Santa Susana de Chiviaza", "Yunganza"]
+      },
+      {
+        "canton": "Logroño",
+        "parroquias": ["Logroño", "Yaupi", "Shimpis"]
+      },
+      {
+        "canton": "Pablo Sexto",
+        "parroquias": ["Pablo Sexto"]
+      },
+      {
+        "canton": "Palora",
+        "parroquias": ["Palora", "Arapicos", "Cumandá", "Sangay", "16 de Agosto"]
+      },
+      {
+        "canton": "San Juan Bosco",
+        "parroquias": ["San Juan Bosco", "Pan de Azúcar", "San Carlos de Limón", "San Jacinto de Wakambeis", "Santiago de Panantza"]
+      },
+      {
+        "canton": "Santiago",
+        "parroquias": ["Santiago de Méndez", "Copal", "Patuca", "San Luis de El Acho", "Tayuza", "San Francisco de Chinimbimi"]
+      },
+      {
+        "canton": "Sucúa",
+        "parroquias": ["Sucúa", "Asunción", "Huambi", "Logroño", "Santa Marianita de Jesús"]
+      },
+      {
+        "canton": "Taisha",
+        "parroquias": ["Taisha", "Huasaga", "Macuma", "Pumpuentsa", "Tuutinentza"]
+      },
+      {
+        "canton": "Tiwintza",
+        "parroquias": ["Santiago", "San José de Morona"]
+      }
+    ]
+  },
+  {
+    "provincia": "Napo",
+    "cantones": [
+      {
+        "canton": "Tena",
+        "parroquias": ["Tena", "Ahuano", "Chontapunta", "Pano", "Puerto Misahuallí", "Puerto Napo", "Talag"]
+      },
+      {
+        "canton": "Archidona",
+        "parroquias": ["Archidona", "Cotundo", "Hatun Sumaku", "San Pablo de Ushpayacu"]
+      },
+      {
+        "canton": "Carlos Julio Arosemena Tola",
+        "parroquias": ["Carlos Julio Arosemena Tola"]
+      },
+      {
+        "canton": "El Chaco",
+        "parroquias": ["El Chaco", "Gonzalo Díaz de Pineda", "Linares", "Oyacachi", "Santa Rosa", "Sardinas"]
+      },
+      {
+        "canton": "Quijos",
+        "parroquias": ["Baeza", "Cuyuja", "Papallacta", "San Francisco de Borja", "Sumaco"]
+      }
+    ]
+  },
+  {
+    "provincia": "Orellana",
+    "cantones": [
+      {
+        "canton": "Francisco de Orellana",
+        "parroquias": ["El Coca", "Alejandro Labaka", "Dayuma", "El Dorado", "El Edén", "García Moreno", "Inés Arango", "La Belleza", "Nuevo Paraíso", "San José de Guayusa", "San Luis de Armenia", "Taracoa"]
+      },
+      {
+        "canton": "Aguarico",
+        "parroquias": ["Nuevo Rocafuerte", "Tiputini", "Capitán Augusto Rivadeneira", "Santa María de Huiririma"]
+      },
+      {
+        "canton": "La Joya de los Sachas",
+        "parroquias": ["La Joya de los Sachas", "Enokanqui", "Lago San Pedro", "Pompeya", "San Carlos", "San Sebastián del Coca", "Tres de Noviembre", "Unión y Progreso"]
+      },
+      {
+        "canton": "Loreto",
+        "parroquias": ["Loreto", "Ávila", "Puerto Murialdo", "San José de Dahuano", "San José de Payamino"]
+      }
+    ]
+  },
+  {
+    "provincia": "Pastaza",
+    "cantones": [
+      {
+        "canton": "Pastaza",
+        "parroquias": ["Puyo", "10 de Agosto", "Fátima", "Shell", "Tarqui", "Teniente Hugo Ortiz", "Veracruz", "El Triunfo", "Pomona", "Canelos", "Diez de Agosto", "Sarayacu", "Río Corrientes", "Río Tigre"]
+      },
+      {
+        "canton": "Arajuno",
+        "parroquias": ["Arajuno", "Curaray"]
+      },
+      {
+        "canton": "Mera",
+        "parroquias": ["Mera", "Madre Tierra", "Shell"]
+      },
+      {
+        "canton": "Santa Clara",
+        "parroquias": ["Santa Clara", "San José"]
+      }
+    ]
+  },
+  {
+    "provincia": "Pichincha",
+    "cantones": [
+      {
+        "canton": "Quito",
+        "parroquias": ["Belisario Quevedo", "Carcelén", "Centro Histórico", "Chilibulo", "Chimbacalle", "Cochapamba", "Comité del Pueblo", "Concepción", "Cotocollao", "El Condado", "El Inca", "Guamaní", "Iñaquito", "Itchimbía", "Jipijapa", "Kennedy", "La Argelia", "La Concha", "La Ecuatoriana", "La Ferroviaria", "La Libertad", "La Mena", "Magdalena", "Mariscal Sucre", "Ponceano", "Puengasí", "Quitumbe", "Rumipamba", "San Bartolo", "San Juan", "Solanda", "Turubamba", "Alangasí", "Amaguaña", "Atahualpa (Habaspamba)", "Calacalí", "Calderón (Carapungo)", "Conocoto", "Cumbayá", "Chavezpamba", "Checa (Chilpa)", "El Quinche", "Gualea", "Guangopolo", "Guayllabamba", "La Merced", "Llano Chico", "Lloa", "Nanegal", "Nanegalito", "Nayón", "Nono", "Pacto", "Perucho", "Pifo", "Píntag", "Pomasqui", "Puéllaro", "San Antonio de Pichincha", "San José de Minas", "Tababela", "Tumbaco", "Yaruquí", "Zámbiza"]
+      },
+      {
+        "canton": "Cayambe",
+        "parroquias": ["Cayambe", "Juan Montalvo", "Ayora", "Olmedo (Pesillo)", "Cangahua", "Otón", "Santa Rosa de Cuzubamba"]
+      },
+      {
+        "canton": "Mejía",
+        "parroquias": ["Machachi", "Alóag", "Aloasí", "Cutuglahua", "El Chaupi", "Manuel Cornejo Astorga (Tandapi)", "Tambillo", "Uyumbicho"]
+      },
+      {
+        "canton": "Pedro Moncayo",
+        "parroquias": ["Tabacundo", "La Esperanza", "Malchinguí", "Tocachi", "Tupigachi"]
+      },
+      {
+        "canton": "Pedro Vicente Maldonado",
+        "parroquias": ["Pedro Vicente Maldonado"]
+      },
+      {
+        "canton": "Puerto Quito",
+        "parroquias": ["Puerto Quito"]
+      },
+      {
+        "canton": "Rumiñahui",
+        "parroquias": ["Sangolquí", "Cotogchoa", "Rumipamba", "San Pedro de Taboada", "San Rafael"]
+      },
+      {
+        "canton": "San Miguel de los Bancos",
+        "parroquias": ["San Miguel de los Bancos", "Mindo", "Pedro Vicente Maldonado"]
+      }
+    ]
+  },
+  {
+    "provincia": "Santa Elena",
+    "cantones": [
+      {
+        "canton": "Santa Elena",
+        "parroquias": ["Ballenita", "Santa Elena", "Atahualpa", "Chanduy", "Colonche", "Manglaralto", "Simón Bolívar"]
+      },
+      {
+        "canton": "La Libertad",
+        "parroquias": ["La Libertad"]
+      },
+      {
+        "canton": "Salinas",
+        "parroquias": ["Carlos Espinoza Larrea", "General Alberto Enríquez Gallo", "Vicente Rocafuerte", "Santa Rosa", "Anconcito", "José Luis Tamayo"]
+      }
+    ]
+  },
+  {
+    "provincia": "Santo Domingo de los Tsáchilas",
+    "cantones": [
+      {
+        "canton": "Santo Domingo",
+        "parroquias": ["Abraham Calazacón", "Bombolí", "Chigüilpe", "Río Toachi", "Río Verde", "Santo Domingo de los Colorados", "Zaracay", "Alluriquín", "El Esfuerzo", "Luz de América", "Puerto Limón", "San Jacinto del Búa", "Santa María del Toachi", "Valle Hermoso"]
+      },
+      {
+        "canton": "La Concordia",
+        "parroquias": ["La Concordia", "Monterrey", "La Villegas", "Plan Piloto"]
+      }
+    ]
+  },
+  {
+    "provincia": "Sucumbíos",
+    "cantones": [
+      {
+        "canton": "Lago Agrio",
+        "parroquias": ["Nueva Loja", "Dureno", "El Eno", "General Farfán", "Pacayacu", "Jambelí", "Santa Cecilia"]
+      },
+      {
+        "canton": "Cascales",
+        "parroquias": ["El Dorado de Cascales", "Santa Rosa de Sucumbíos", "Sevilla"]
+      },
+      {
+        "canton": "Cuyabeno",
+        "parroquias": ["Tarapoa", "Cuyabeno", "Aguas Negras"]
+      },
+      {
+        "canton": "Gonzalo Pizarro",
+        "parroquias": ["Lumbaqui", "El Reventador", "Gonzalo Pizarro", "Puerto Libre"]
+      },
+      {
+        "canton": "Putumayo",
+        "parroquias": ["Puerto El Carmen de Putumayo", "Palma Roja", "Puerto Bolívar", "Puerto Rodríguez", "Santa Elena"]
+      },
+      {
+        "canton": "Shushufindi",
+        "parroquias": ["Shushufindi", "Limoncocha", "Pañacocha", "San Pedro de los Cofanes", "San Roque", "Siete de Julio"]
+      },
+      {
+        "canton": "Sucumbíos",
+        "parroquias": ["La Bonita", "El Playón de San Francisco", "La Sofía", "Rosa Florida", "Santa Bárbara"]
+      }
+    ]
+  },
+  {
+    "provincia": "Tungurahua",
+    "cantones": [
+      {
+        "canton": "Ambato",
+        "parroquias": ["La Matriz", "La Península", "Celiano Monge", "Huachi Loreto", "Huachi Chico", "Atocha – Ficoa", "Ambatillo", "Atahualpa", "Augusto N. Martínez", "Constantino Fernández", "Cunchibamba", "Izamba", "Juan Benigno Vela", "Montalvo", "Pasa", "Picaihua", "Pilahuín", "Pishilata", "Quisapincha", "San Bartolomé de Pinllo", "San Fernando", "Santa Rosa", "Totoras", "Unamuncho"]
+      },
+      {
+        "canton": "Baños de Agua Santa",
+        "parroquias": ["Baños de Agua Santa", "Lligua", "Río Negro", "Río Verde", "Ulba"]
+      },
+      {
+        "canton": "Cevallos",
+        "parroquias": ["Cevallos"]
+      },
+      {
+        "canton": "Mocha",
+        "parroquias": ["Mocha", "Pinguilí"]
+      },
+      {
+        "canton": "Patate",
+        "parroquias": ["Patate", "El Triunfo", "Los Andes", "Sucre"]
+      },
+      {
+        "canton": "Quero",
+        "parroquias": ["Quero", "Rumipamba", "Yanayacu"]
+      },
+      {
+        "canton": "San Pedro de Pelileo",
+        "parroquias": ["Pelileo", "Pelileo Grande", "Benítez", "Bolívar", "Cotaló", "Chiquicha", "El Rosario", "García Moreno", "Guambaló", "Huambaló", "Salasaca"]
+      },
+      {
+        "canton": "Santiago de Píllaro",
+        "parroquias": ["Píllaro", "Ciudad Nueva", "Baquerizo Moreno", "Emilio María Terán", "Marcos Espinel", "Presidente Urbina", "San Andrés", "San José de Poaló", "San Miguelito"]
+      },
+      {
+        "canton": "Tisaleo",
+        "parroquias": ["Tisaleo", "Quinchicoto"]
+      }
+    ]
+  },
+  {
+    "provincia": "Zamora Chinchipe",
+    "cantones": [
+      {
+        "canton": "Zamora",
+        "parroquias": ["El Limón", "Zamora", "Cumbaratza", "Guadalupe", "Imbana", "Pachicutza", "Sabio", "San Carlos de las Minas", "Timbara"]
+      },
+      {
+        "canton": "Centinela del Cóndor",
+        "parroquias": ["Zumbi", "Panguintza", "Triunfo-Dorado"]
+      },
+      {
+        "canton": "Chinchipe",
+        "parroquias": ["Zumba", "Chito", "El Chorro", "La Chonta", "Pucapamba", "San Andrés"]
+      },
+      {
+        "canton": "El Pangui",
+        "parroquias": ["El Pangui", "El Guismi", "Pachicutza", "Tundayme"]
+      },
+      {
+        "canton": "Nangaritza",
+        "parroquias": ["Guayzimi", "Zurmi", "Nuevo Paraíso"]
+      },
+      {
+        "canton": "Palanda",
+        "parroquias": ["Palanda", "El Porvenir del Carmen", "La Canela", "San Francisco del Vergel", "Valladolid"]
+      },
+      {
+        "canton": "Paquisha",
+        "parroquias": ["Paquisha", "Bellavista", "Nuevo Quito"]
+      },
+      {
+        "canton": "Yacuambi",
+        "parroquias": ["28 de Mayo", "La Canela", "Tutupali"]
+      },
+      {
+        "canton": "Yantzaza",
+        "parroquias": ["Yantzaza", "Chicaña", "Los Encuentros"]
+      }
+    ]
+  }
+]

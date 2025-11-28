@@ -1,0 +1,9 @@
+{
+  "name": "Copy of CONARE 2.0",
+  "description": "CONARE (Control Nacional de Respuesta y Emergencias) is a futuristic, anonymous, highly secure citizen-safety app for Ecuador, with real-time reporting, patrol evaluation, and commander voting.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
